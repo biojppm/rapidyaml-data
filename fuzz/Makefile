@@ -108,7 +108,7 @@ help:
 	@echo "Examples:"
 	@echo
 	@echo "    make allbin DURATION=100"
-	@echo "    make FUZZBIN=ryml-fuzz-yaml_tree DURATION=100"
+	@echo "    make FUZZBIN=bin/ryml-fuzz-yaml_tree DURATION=100"
 	@echo
 	@echo "Fuzz help:"
 	@echo
