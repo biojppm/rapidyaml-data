@@ -36,7 +36,13 @@ WORKERS ?= $(shell echo $$(( $(shell nproc) / 2 )))
 OPTS_ += -workers=$(WORKERS)
 # how many errors to find (or hit duration)
 JOBS ?= 20
-OPTS_ += -fork=$(JOBS)
+# bug in libfuzzer: https://github.com/llvm/llvm-project/issues/201274
+FORK ?= 0
+ifneq ($(FORK),0)
+  OPTS_ += -fork=$(JOBS)
+else
+  OPTS_ += -jobs=$(JOBS)
+endif
 # re-read periodically to check for new inputs
 RELOAD ?= 1
 OPTS_ += -reload=$(RELOAD)
@@ -112,7 +118,6 @@ help:
 	@echo
 	@echo "Fuzz help:"
 	@echo
-	$(FUZZBIN) -help=1 2>&1
 
 
 .PHONY: allbin
