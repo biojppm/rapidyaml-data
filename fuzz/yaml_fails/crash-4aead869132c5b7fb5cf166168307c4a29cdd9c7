@@ -1,0 +1,10 @@
+base: &base
+  name:  Suite 16
+  city: E
+bar: &bar
+  <<: *base
+  age: 2airs66666666oo
+  <<: *base
+  age: 10do Alley
+  &keyref key: &valref val
+*valref : *keyref
