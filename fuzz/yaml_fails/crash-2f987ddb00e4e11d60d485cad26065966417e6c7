@@ -1,0 +1,10 @@
+- &CENTER {}: 1
+  y: 2ig
+- <<: *CENTER
+- &BIG
+  y: 2
+  r: 10
+  label: center/big
+- <<: *CENTER
+  r: 10
+  label: ceng
