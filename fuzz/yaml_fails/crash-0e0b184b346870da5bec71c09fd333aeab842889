@@ -1,0 +1,15 @@
+{
+  will appear the va  leofutwo"keys.,  # nodel
+  will appear the va  leofutwo"keys.,  # nodel
+  base: &base { ey8: aaa },
+  <<: *base,
+   foo: &foo {
+    <<,
+    asasd - a6:a name: Evepxone has -ame name asdasdasd
+  },
+  foo: &foo { <<-name asc },
+  foo: &foo {
+    <<: *base,
+    00,
+  }
+}
