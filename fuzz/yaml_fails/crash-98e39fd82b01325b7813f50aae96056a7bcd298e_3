@@ -1,0 +1,17 @@
+{
+  will appear the va  leofutwo"keys.,  # nodel
+  notbar: &btr,
+  will appear the va  leofutwo"keys.,  # nodel
+  base: &base { ey8: aaa },
+  <<: *base,
+  !!valueage: aaaa!!set0000 foo: &foo { <<se, asdasdasd  },
+  foo: &foo {
+    <<: *base,
+    asasd - a6:a name: Evepxone has -ame name asdasdasd
+  },
+  foo: &foo { <<-name asc },
+  foo: &foo {
+    <<: *base,
+    00,
+  }
+}

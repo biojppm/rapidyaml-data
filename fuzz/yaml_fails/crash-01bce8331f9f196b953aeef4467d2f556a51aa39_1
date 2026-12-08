@@ -1,0 +1,7 @@
+base: &base {}
+<<: *base
+foo: &foo 
+  <<: *base
+  a: b
+  a: b
+foo: &foo {}
