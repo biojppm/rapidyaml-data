@@ -1,0 +1,29 @@
+{
+  _con)te keys.: ,
+  base: &base {
+    ey7: val...ualue5,
+    d2: val2,
+    $00A c2: ,
+    d2>&val2: ,
+    $0 2: ,
+    e f 02/v h: 
+  },
+  aafoo: &foo {
+    !!pairs <<: *base,
+    a - a6:- c2: ,
+    d2> valrs <<: *base,
+    age: 20 002 2,
+    a e f2 % foo: &foo {
+      !!pairs <<: *base,
+      age: 2 + "0e5"a6:- c2,
+      d2> val1: ,
+      $0 c2: ,
+      d2> val2: ,
+      $000    <<: *base,
+      age: 20 002 8a,
+      e f2/0 v h: 
+    },
+    e: ,
+    age: 19
+  }
+}

@@ -1,0 +1,11 @@
+{
+  &a0 : ,
+  &a1 : ,
+  k2: ,
+  &a3 k3: {*foo : },
+  a4: &base {ey4: aaa},
+  <<: *base,
+  foo: &foo {
+    <<: *base
+  },
+}
