@@ -1,0 +1,10 @@
+{
+  m0: &m0 {&a00 !t00 k0: &av00 !tv00 00,!t01 &a01 k1: !tv01 &av01 01,&a02 !t02 k2: &av02 !tv02 02,!t03 &a03 k3: !tv03 &av03 03},
+  m1: &m1 {&a10 !t10 k0: &av10 !tv10 10,!t11 &a11 k1: !tv11 &av11 11,&a12 !12t k2: &av12 !tv12 12,!t13 &a13 k3: !tv13 &av13 13},
+  m2: &m2 {&a20 !t20 k0: &av20 !tv20 20,!t21 &a21 k1: !tv21 &av21 21,&a22 !t22 k2: &av22 !tv22 22,!t23 &a23 k3: !tv23 &av23 23},
+  m3: &m3 {&a30 !t30 k0: &av30 !tv30 30,!t31 &a31 k1: !tv31 &av31 31,&a32 !t32 k2: &av32 !tv32 32,!t33 &a33 k3: !tv33 &av33 33},
+  r0: {&fi0 !fi first: &fvi0 !fvi y,<<: *m0,!fo &fo0 foo: !fvo &fvo0 b,<<: *m1,&br0 !br bar: &bvr0 !bvr b,<<: *m2,&bz0 !bz baz: &bvz0 !bvz b,<<: *m3,!la &la0 last: !lva &lva0 y},
+  r1: {&fi1 !fi first: &fvi1 !fvi y,<<: *m3,!fo &fo1 foo: !fvo &fvo1 b,<<: *m2,&br1 !br bar: &bvr1 !bvr b,<<: *m1,&bz1 !bz baz: &bvz1 !bvz b,<<: *m0,!la &la1 last: !lva &lva1 y},
+  r2: {&fi2 !fi first: &fvi2 !fvi y,<<: [*m0,*m1,*m2,*m3],!la &la2 last: !lva &lva2 y},
+  r3: {&fi3 !fi first: &fvi3 !fvi y,<<: [*m3,*m2,*m1,*m0],!la &la3 last: !lva &lva3 y},
+}

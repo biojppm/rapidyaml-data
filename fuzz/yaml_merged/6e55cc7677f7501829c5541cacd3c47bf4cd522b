@@ -1,0 +1,10 @@
+--- 2anch1
+--- &anch2
+---
+unicode: "★𝄞"
+cotrol: "\b1998921	99	000\n"
+hex esc: "\r\n is \r\n"
+---
+ "\r\n \r\n"
+--- {hex esc: "\r\n is \r\n"}
+--- ["\r\n is \r\n"]

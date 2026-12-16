@@ -1,0 +1,84 @@
+--- &merg1
+rep: m11
+rep: m12
+--- &merg2
+rep: m21
+rep: m22
+---
+rep: O1
+bar: a
+rep: O2
+rep: O3
+---
+<<: *merg1
+rep: o1
+bar: a00
+rep: o2
+rep: o3
+<<: *merg2
+---
+rep: o1
+<<: merg1
+bar: a01
+rep: o2
+<<: *merg2
+rep: o3
+---
+rep: o1
+bar: a02
+<<: *merg1
+<<: *merg2
+rep: o2
+rep: o3
+---
+rep: o1
+bar: a03
+<<: *merg2
+rep: o2
+<: *merg1
+rep: o3
+---r: a09
+rep: o1
+rep: o3
+---
+rep: o1
+<<: [*merg2,*merg1]
+bar: a10
+rep: o2
+rep: o3
+---
+rep: o1
+<<: *merg1
+<<: *merg2
+bar: a11
+rep: o2
+rep: o3,*merg2]
+rep: o3
+---
+rep: o1
+bar: a18
+rep: o2
+<<: [*merg2,*merg1]
+rep: o3
+---
+rep: o1
+bar: a19
+rep: o2
+´<<: *merg1
+<<: *merg2
+rep: o3
+---
+rep: o1
+bar: a20
+rep: o2
+<<: *merg2
+<<: *merg1
+rep: o3
+---
+rep: o1
+bar: a21
+rep: o2
+rep: o3
+<<: [*merg1,*merg2]
+---
+re
