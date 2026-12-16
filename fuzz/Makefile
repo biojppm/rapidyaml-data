@@ -68,6 +68,7 @@ OPTS_ += -seed=$(SEED)
 
 # corpus directories
 # the first directory is the destination when merging!
+# note the trailing slash! it is neeeded for directories
 CORPUS_YAML_ALL := \
 	yaml_merged/ \
 	yaml_fails/ \
@@ -78,8 +79,8 @@ CORPUS_JSON_ALL := \
 	json_fails/ \
 	json_rapidyamldump/
 CORPUS_SRLZ_ALL := \
-	json_merged/ \
-	json_fails/
+	srlz_merged/ \
+	srlz_fails/
 # can be set by the caller
 CORPUS_YAML ?= $(CORPUS_YAML_ALL)
 CORPUS_JSON ?= $(CORPUS_JSON_ALL)
