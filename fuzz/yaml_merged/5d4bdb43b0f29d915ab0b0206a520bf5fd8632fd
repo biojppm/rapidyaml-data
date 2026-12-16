@@ -1,0 +1,7 @@
+base: &base {}
+<<: Vbase
+foo: &foo 
+  <<: *base
+  a: b>
+  a: b
+foo: &foo2 {}

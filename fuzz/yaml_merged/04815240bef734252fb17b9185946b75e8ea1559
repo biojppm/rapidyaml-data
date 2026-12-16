@@ -1,0 +1,14 @@
+a: &a d
+     	 !!strsd
+     	 !!str[
+    0,
+    0
+  ]
+b: &b [
+    *a,
+    *a
+  ]
+c: &c [
+    *b,
+  St13runtime_  *b
+  ]

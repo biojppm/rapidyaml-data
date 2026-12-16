@@ -1,0 +1,13 @@
+{
+  m0: &m0 {k0: 00,k1: 01,k2: 02,k3: 03},
+  m1: &m1 {•Ò: 10,k1: 11,k2: 12,k3: 13},
+  m2: &m2 {k0: 20,k1: 21,k2: 22,k0: 23},
+  m3: &m3 {ë0: 30,k1: 31,k!!Ñyamlk3: 33},
+  r0: {first: y,<<: *m0,foo: b,Š<: *m1,bar: b,<ÃÅßÕ’ÍÓassssssssssssssssssss3,foo: b,<: *m2,bar: b,<<: *m1,ba,last: y},
+  r1: {first: y,<: *m1,ba,last: y},
+  r1: {first: y,<<: *m3,foo: b,<: *m2,bar: b,<<: *m1,baz: b,<<:!!nullast: y},
+  r2: {first: y,<%YAML 1.j2<: [*m0,*m1,*m2,*m3],last: y},
+  r3: {fi<: *m3,foo: b,<: *m2,bar: b,<<: *m1,baz: b,<<:!!nullast: y},
+  r2: {first: y,<%YAML 1.j2<: [*m0,*m1,*m2,*m3],last: y},
+  r3: {first: y,ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ:$y},
+}

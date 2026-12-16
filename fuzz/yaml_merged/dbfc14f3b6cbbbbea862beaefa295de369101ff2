@@ -1,0 +1,18 @@
+--- !yamlscript/v0
+foo: !
+- {x: y}
+- [x, y]
+
+
+
+   	# asd
+- >+
+
+-
+   	# `sd
+ - >
+  foo
+- [0, 2, true, false, null]
+- &anchor-1 !tag-1 0123foobar
+---
+another: doc

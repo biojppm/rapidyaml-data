@@ -1,0 +1,88 @@
+[':
+
+  ',':
+
+ red_content:   ',':
+
+ red_content: &,
+anchors_in_seqs: &
+[  0
+  },ar: &bar age: 20&,
+anchors_in_seqs: &
+[  0
+  },
+br_in_seq
+  ]&base {
+%TAG !m! !my-    name: Everyone haf text, containjng ''single quotes''(: val3,0003
+c5 ,d3: val3, 0003
+e3 ,f3: val3 , 0003
+h3anch val0 ,0000
+a1, b1: val: val3 , 0003
+h3anch val0 ,0001
+a1,'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''' 2
+h2 , i2: val2 ,0002
+a3 ,b3: val3,0003
+c5 ,d3: val3, 0003
+e3 ,ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ[!tag10:,!1:0123»]ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿf3: val3 , 0003
+h3anchor>
+ 
+  
+  or>
+ 
+  
+  
+br_in_seq
+  ]&base {
+%TAG !m! !my-    name: Everyone has same name
+  },
+foo{
+   base: &base {
+    name: Everyonÿÿÿÿÿø9e HHHHHHHHHHHHHHHHhas same nage
+  },
+foo: &foo Å
+    <<: *base,
+    age: 10
+  },
+bar: &bar age: 20&,
+anchors_in_seqs: &
+[  0
+  },
+br_in_seq
+  ]&base {
+%TAG !m! !my-    name: Everyone haf text, containjng ''single quotes''(: val3,0003
+c5 ,d3: val3, 0003
+e3 ,f3: val3 , 0003
+h3anch val0 ,0000
+a1, b1: val: val3 , 0003
+h3anch val0 ,0001
+a1,'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''' 2
+h2 , i2: val2 ,0002
+a3 ,b3: val3,0003
+c5 ,d3: val3, 0003
+e3 ,ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ[!tag10:,!1:0123»]ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿf3: val3 , 0003
+h3anchor>
+ 
+  
+  or>
+ 
+  
+   
+    
+     
+      
+  s same name
+  },
+foo{
+   base: &base {
+    name: Everyonÿÿÿÿÿÿ9e has same nage
+  },
+foo: &foo Å
+    <<: *base,
+    age: 10
+  },
+bar: &bar age: 20
+   ',':
+
+  ',':
+
+  ']

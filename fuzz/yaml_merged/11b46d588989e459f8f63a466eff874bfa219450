@@ -1,0 +1,14 @@
+--- &full
+&ak0 !tk0 k0: &av0 !tv0 v0
+&ak1 !tk1 k1: &av1 !tvœﬂv1
+&ak2 !tk2 k2: &av2 !tv2 v2
+*av0 :
+  *av0 : *ak0
+  *ak0 : *ak1
+  *av2 : *ak2
+---
+sub: *full
+---
+which: merge
+<<erge: which
+--- *full

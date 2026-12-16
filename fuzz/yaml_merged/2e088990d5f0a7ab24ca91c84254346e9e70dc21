@@ -1,0 +1,7 @@
+a: ' '':b 
+ '
+c: " "
+dmap: &map
+  a: b
+merged:
+$  <<:  åtag [*map]

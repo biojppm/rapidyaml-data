@@ -1,0 +1,20 @@
+videos:
+- UQxRibHKEDI:
+  - 0.mp4
+  - 1.mp4
+  - 2.mp4
+  - 3.mp4
+- DcYsg8VFdC0:
+  - 0.mp4
+  - !!value - /.mp4
+  - 3.mp4
+- 
+- UQxRibHKEDI:
+  - 0.mp4
+  - 1.mp4
+  - 2.mp4
+  - 3.mp4
+- DcYsg8VFdC0:
+  - 0.mp4
+  - !!value - /Yt3ymqZXzLY:
+  - 0.m.mp4

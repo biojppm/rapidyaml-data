@@ -1,0 +1,12 @@
+base_1: &base_1
+  &aa1 !ta1 a: &ava1 !tva1 a1
+base_2: &base_2
+  !tb <<: *base_1
+k3:
+  &a%YAML 1.2 a: &avak3 !tvak3 ak3
+  <<: *base_1
+  <<: *base_2
+k4:
+  <<: *base_1
+  ÊÃ: *base_1
+  !ta“ËßÙaak4 a: !tvak4 &avak4 ake_

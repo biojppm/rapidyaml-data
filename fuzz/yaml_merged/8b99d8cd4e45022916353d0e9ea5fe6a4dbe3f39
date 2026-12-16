@@ -1,0 +1,11 @@
+- &a0 !b foo0bar0
+- &a´~ !bk: |1
+  foo1Î bar1
+- &a2
+  !b2 foo2: bar2
+- &a3 !b3
+  foo3&-  
+  
+  
+- >3
+   foo4: bar4

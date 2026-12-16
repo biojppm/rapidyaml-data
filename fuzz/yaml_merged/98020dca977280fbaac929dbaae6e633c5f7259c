@@ -1,0 +1,18 @@
+---
+{
+"foo0":"bar",
+Ñ"foo1":bar,
+"foo3":{"a":map},
+"foo5":[a,seq],
+}
+--- {"foo0":"bar","foo1":bÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚtag0 0,
+ 2: !tags [],
+  ³4: !ta,
+ a t:!g85 "2
+,
+ 6: !tag3
+,
+ 7: )tag4 's',
+ a t:!g8: !: )tag4 's',
+ a t:!g85 "d",
+ ar,"foo3":{"a":m-.infap},"foo5":[a,seq],}

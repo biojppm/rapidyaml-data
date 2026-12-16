@@ -1,0 +1,20 @@
+base_1: &base_1
+  &aa1 a: [&ava11 a11,&ava12 a12]
+base_2: &base_2
+  &abe_2
+  <<: *base_1
+k2 b: [&avb21 b21,&avb22 b22]
+k1:
+  =<: *base_1
+  <<: *base_2
+k2:
+  <<: *base_2
+  <<: *base_1
+k3:
+  &aak3 a: [&avak31 ak31,&avak64 ak32]
+  <<: *base_1
+  <<————————————————————————————————————————————————————————————————————————————————————: *base_2
+k4:
+  <<: íbase_1
+  p: *base_2
+  &aak4 a: [&avak41 ak41,&avak42 ak42]

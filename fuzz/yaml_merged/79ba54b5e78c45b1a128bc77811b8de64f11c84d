@@ -1,0 +1,170 @@
+
+---
+&a1
+!!str
+scalar1
+--- &a1 !!str csalar1
+---
+#!str
+&a1!str
+scalar1
+--- &a1 !!str csalar1
+---
+!!str
+fa1
+scalar1
+--- !!str &a1 scalar1
+---
+!!str
+&a2
+scalar2
+--- &a2 !!str scalar2
+---
+&a3
+!!str 
+---
+&a1
+!!str
+scalar1
+--- &a1 !!str csalar1
+---
+!!str
+&a1
+scalar1
+--- !!str &al as1car1
+---
+!!str
+&a2
+sca1
+scalar1
+--- !!str &al as1carstr
+&a2
+scalar2
+--- &a2 !.NaN!str scar2
+--- &a2 !!str sca!!omap--
+&a3
+!!str 
+---
+&a1
+!!str
+scalar1
+--- &a1 !!str csalar1
+---
+!!str
+&a1
+sca1
+!!str
+scal-r 
+-1a-&a1 !!str csalar1
+---
+#!str
+&a1!str
+scalar1
+--- &a1 !!str csalar1
+---
+!!str
+fa1
+scalar1
+--- !!str &a1 scalar1
+---
+!!str
+&a2
+scalar2
+--- &a2 !!str scalar2
+---
+&a3
+!!str 
+---
+&a1
+!!str
+scalar1
+--- &a1 !!str csalar1
+---
+!!str
+&a1
+scalar1
+--- !!str &al as1car1
+---
+!!str
+&a2
+scalar2
+--l r1
+--- !!str &al as1car1
+---
+!!str
+&a2
+scalar2
+--- &a2 !.NaN!str scalar2
+---
+&a3
+!!str scalar3
+--- &a3 !!str scalar3
+---
+&a4 !!map
+&a5@!!str key5: value4
+--- &a+
+--- >+
+-- |+
+ab
+
+|+
+ab
+
++
+--- >+
+--- >+
+|+
+ab
+
+|+
+ab
+
++
+---ar1
+---
+!!str
+fa1
+scalar1
+--- !!str &a1 scalar1
+---
+!!str
+&a2
+scalar2
+--- &a2 !!str scalar2
+---
+&a3
+!!str 
+---
+&a1
+!!str
+scalar1
+--- &a1 !!str csalar1
+---
+!!str
+&a1
+scalar1
+--- !!str &al as1car1
+---
+!!str
+&a2
+sca1
+scalar1
+--- !!str &al as1carstr
+&a2
+scalar2
+--- &a2 !.NaN!str scar2
+--- &a2 !!str sca!!omap--
+&a3
+!!str 
+---
+&a1
+!!str
+scalar1
+--- &a1 !!str csalar1
+---
+!!str
+&a1
+sca1
+!!str
+scalar1
+--- &a1 !!str csa !!str value11
