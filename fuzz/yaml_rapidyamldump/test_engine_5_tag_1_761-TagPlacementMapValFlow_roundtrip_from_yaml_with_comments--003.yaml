@@ -1,8 +1,0 @@
-{
-x: !tag,
-   # this is a comment
-
-a: !tag 0,
-b: !tag [],
-c: !tag {},
-}

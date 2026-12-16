@@ -1,0 +1,6 @@
+map:
+   # this is a comment
+
+ !t
+ &a
+ - a

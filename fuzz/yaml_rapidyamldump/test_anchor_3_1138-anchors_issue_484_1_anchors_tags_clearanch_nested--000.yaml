@@ -1,0 +1,18 @@
+base_1: &base_1
+  &aa1 !ta1 a: [&ava11 !tva11 a11,&ava12 !tva12 a12]
+base_2: &base_2
+  !tb2 &ab2 b: [!tvb21 &avb21 b21,!tvb22 &avb22 b22]
+k1:
+  <<: *base_1
+  <<: *base_2
+k2:
+  <<: *base_2
+  <<: *base_1
+k3:
+  &aak3 !tak3 a: [&avak31 !tvak31 ak31,&avak32 !tvak32 ak32]
+  <<: *base_1
+  <<: *base_2
+k4:
+  <<: *base_1
+  <<: *base_2
+  !tak4 &aak4 a: [!tvak41 &avak41 ak41,!tvak42 &avak42 ak42]

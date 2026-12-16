@@ -1,8 +1,0 @@
-
-skip_commits:
-  files:
-    - a
-    - b
-    - c
-    - d
-    - e

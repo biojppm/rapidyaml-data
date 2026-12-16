@@ -1,0 +1,8 @@
+a:
+  sub:
+    ? -    b:
+    ? -    c:
+    ? d  >
+   # this is a comment
+
+e: 

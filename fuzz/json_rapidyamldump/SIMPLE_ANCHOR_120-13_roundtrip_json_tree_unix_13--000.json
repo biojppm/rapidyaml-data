@@ -1,0 +1,10 @@
+{
+  "a": "b",
+  "*vref": "c",
+  "aa": "bb",
+  "aaa": "bbb",
+  "foo": {
+    "*kref": "cc",
+    "*kvref": "dd"
+  }
+}

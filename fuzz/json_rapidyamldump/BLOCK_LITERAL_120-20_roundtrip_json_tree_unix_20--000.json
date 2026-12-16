@@ -1,0 +1,5 @@
+{
+  "example": "HTML goes into YAML without modification\n",
+  "message": "<blockquote style=\"font: italic 12pt Times\">\n<p>\"Three is always greater than two,\n   even for large values of two\"</p>\n<p>--Author Unknown</p>\n</blockquote>\n",
+  "date": "2007-06-01"
+}

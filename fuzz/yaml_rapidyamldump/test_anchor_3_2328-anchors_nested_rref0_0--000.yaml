@@ -1,0 +1,11 @@
+{
+  base: &base {
+    base0: 0,
+    base1: 1,
+  },
+  foo: &foo {
+    <<: *base,
+    foo0: 0,
+    foo1: 1,
+  },
+}

@@ -1,0 +1,6 @@
+{
+  !kt a: !vt 8,
+  &ka b: &va 9,
+  &ka !kt c: &va !vt 10,
+  !kt &ka d: !vt &va 11,
+}

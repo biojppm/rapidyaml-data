@@ -1,0 +1,3 @@
+&docanchor
+? &anchor {key: val}
+: foo

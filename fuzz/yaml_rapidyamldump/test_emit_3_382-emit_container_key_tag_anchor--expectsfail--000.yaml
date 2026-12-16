@@ -1,0 +1,14 @@
+{
+  !kt []: !vt 0,
+  &ka []: &va 1,
+  &ka !kt []: &va !vt 2,
+  !kt &ka []: !vt &va 3,
+  !kt {}: !vt 4,
+  &ka {}: &va 5,
+  &ka !kt {}: &va !vt 6,
+  !kt &ka {}: !vt &va 7,
+  !kt a: !vt 8,
+  &ka b: &va 9,
+  &ka !kt c: &va !vt 10,
+  !kt &ka d: !vt &va 11,
+}

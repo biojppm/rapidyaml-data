@@ -1,0 +1,8 @@
+scalar: &scalar a
+seq: &seq [b]
+map1: &map1
+  c: d
+map2: &map2
+  c: d
+inherit:
+  <<: [*map1,*map2,[seq]]

@@ -1,0 +1,4 @@
+map: !t
+   # this is a comment
+
+  &a !t k: v

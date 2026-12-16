@@ -1,0 +1,17 @@
+map0: &map0
+  key0: val00
+  key1: val10
+  key2: val20
+map1: &map1
+  key1: val11
+map2: &map2
+  key1: val12
+inherit:
+  <<: [*map1,*map2]
+  seq0:
+    - sval00
+    - &sval01 sval01
+  seq1:
+    - sval10
+    - &sval11 sval11
+  *sval01 : *sval11

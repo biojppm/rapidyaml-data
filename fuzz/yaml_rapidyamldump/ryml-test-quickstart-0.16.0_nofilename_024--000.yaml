@@ -1,0 +1,14 @@
+doe: a deer, a female deer
+ray: 'a drop of golden sun'
+me: "a name I call myself"
+far: |-
+  a long long way to go
+sow: >-
+  a needle pulling thread
+seq: [0,1,2,3]
+map: {
+    0: 10,
+    1: 11,
+    2: 12,
+    3: 13
+  }

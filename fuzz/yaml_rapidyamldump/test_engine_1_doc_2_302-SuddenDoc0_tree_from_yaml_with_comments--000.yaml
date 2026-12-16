@@ -1,8 +1,0 @@
-   # this is a comment
-- map:
-   foo: bar
-...
-seq:
-  - a
-  - b
-...

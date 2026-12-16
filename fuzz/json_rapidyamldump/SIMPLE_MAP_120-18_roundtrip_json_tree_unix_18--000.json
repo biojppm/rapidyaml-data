@@ -1,0 +1,7 @@
+[
+  {"a": null},
+  {"a": null,"b": null,"c": null},
+  {"a": 1,"b": 2,"c": null},
+  {"a": 1,"b": null,"c": 2},
+  {"a": null,"b": 1,"c": 2}
+]

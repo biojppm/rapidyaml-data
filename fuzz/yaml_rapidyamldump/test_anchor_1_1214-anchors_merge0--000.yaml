@@ -1,0 +1,21 @@
+- &LEFT {x: 0,y: 2}
+- &BIG {r: 10}
+- &SMALL {r: 1}
+- m0:
+    <<: [*BIG,*LEFT,*SMALL]
+    x: 1
+- m1:
+    <<: [*BIG,*SMALL,*LEFT]
+    x: 1
+- m2:
+    <<: [*LEFT,*BIG,*SMALL]
+    x: 1
+- m3:
+    x: 1
+    <<: [*BIG,*LEFT,*SMALL]
+- m4:
+    x: 1
+    <<: [*LEFT,*BIG,*SMALL]
+- m5:
+    x: 1
+    <<: [*LEFT,*BIG,*SMALL]

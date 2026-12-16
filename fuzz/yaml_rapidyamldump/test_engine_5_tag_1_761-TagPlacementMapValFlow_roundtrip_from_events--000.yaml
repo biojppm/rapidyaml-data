@@ -1,6 +1,0 @@
-{
-  x: !tag ,
-  a: !tag 0,
-  b: !tag [],
-  c: !tag {}
-}

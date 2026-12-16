@@ -1,0 +1,6 @@
+map:
+  value: 10
+  badvalue: reallybad
+seq:
+  - 10
+  - reallybad

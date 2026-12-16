@@ -1,0 +1,12 @@
+{
+  "ref": "ref_val",
+  "a": "ref_val",
+  "b": "*ref",
+  "c": "*ref",
+  "d": "*ref\n",
+  "e": "*ref",
+  "f": "*ref\n",
+  "g": "*ref\n",
+  "h": "*ref",
+  "i": "*ref\n"
+}

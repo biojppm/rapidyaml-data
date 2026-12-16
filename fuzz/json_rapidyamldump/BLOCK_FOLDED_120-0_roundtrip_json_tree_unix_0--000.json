@@ -1,0 +1,16 @@
+[
+  "hello there\n",
+  "hello there\n",
+  "hello there\n",
+  "ciao qua\n",
+  "ciao qua\n",
+  "ciao qua\n",
+  [
+    "hello there\n",
+    "ciao qua\n"
+  ],
+  {
+    "foo": "hello there\n",
+    "bar": "ciao qua\n"
+  }
+]

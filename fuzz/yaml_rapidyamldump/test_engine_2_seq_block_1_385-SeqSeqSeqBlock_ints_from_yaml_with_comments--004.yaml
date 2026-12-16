@@ -1,9 +1,0 @@
-- - - foo1
-    - bar1
-    - baz1
-  - - foo2
-   # this is a comment
-
-    - bar2
-    - baz2
-- back

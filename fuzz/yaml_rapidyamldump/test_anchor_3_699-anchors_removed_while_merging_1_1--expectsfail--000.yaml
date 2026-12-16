@@ -1,0 +1,8 @@
+proto: &p
+  a: b
+merge:
+  rem: a
+  <<: *proto
+  rem: &rem b
+sub:
+  *rem : miss

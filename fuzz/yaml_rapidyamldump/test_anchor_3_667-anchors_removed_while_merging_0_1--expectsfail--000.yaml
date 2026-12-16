@@ -1,0 +1,4 @@
+rem: a
+rem: &rem b
+sub:
+  *rem : miss

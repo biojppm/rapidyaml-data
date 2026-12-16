@@ -1,0 +1,3 @@
+[
+  "Several lines of text, with special:characters, like:this-or-this - - and some \"quotes\" of various 'types'. How about empty lines?\nCan we also have [] or {} inside? Guess we can. And how about at the beginning? { - for example } [ - for example ] - - for example ::- for example\nand now two empty lines -\n\nand now three empty lines -\n\n\nand an empty line, unindented -\nfollowed by more text and another four at the end -"
+]

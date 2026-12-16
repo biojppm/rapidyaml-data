@@ -1,0 +1,8 @@
+[
+  {"foo": null,"bar": null,"baz": null},
+  {"foo": null,"bar": null,"baz": null},
+  {"foo:foo": null,"bar:bar": null,"baz:baz": null},
+  {"foo:foo": null,"bar:bar": null,"baz:baz": null},
+  {":foo:foo": null,":bar:bar": null,":baz:baz": null},
+  {":foo:foo": null,":bar:bar": null,":baz:baz": null}
+]

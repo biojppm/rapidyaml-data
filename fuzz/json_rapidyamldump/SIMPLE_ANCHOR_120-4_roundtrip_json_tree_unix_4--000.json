@@ -1,0 +1,19 @@
+{
+  "anchored_content": "This string will appear as the value of two keys.",
+  "other_anchor": "*anchor_name",
+  "anchors_in_seqs": [
+    "this value appears in both elements of the sequence",
+    "*anchor_in_seq"
+  ],
+  "base": {
+    "name": "Everyone has same name"
+  },
+  "foo": {
+    "<<": "*base",
+    "age": 10
+  },
+  "bar": {
+    "<<": "*base",
+    "age": 20
+  }
+}
