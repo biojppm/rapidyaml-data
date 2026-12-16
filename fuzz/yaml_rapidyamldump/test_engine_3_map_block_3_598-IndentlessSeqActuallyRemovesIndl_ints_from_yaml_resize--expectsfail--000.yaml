@@ -1,0 +1,5 @@
+indentless:
+- {}:
+  : val0
+  ? -
+  : val1

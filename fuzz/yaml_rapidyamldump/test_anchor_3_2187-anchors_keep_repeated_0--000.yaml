@@ -1,0 +1,10 @@
+{
+  m0: &m0 {k0: 00,k1: 01,k2: 02,k3: 03},
+  m1: &m1 {k0: 10,k1: 11,k2: 12,k3: 13},
+  m2: &m2 {k0: 20,k1: 21,k2: 22,k3: 23},
+  m3: &m3 {k0: 30,k1: 31,k2: 32,k3: 33},
+  r0: {first: y,<<: *m0,foo: b,<<: *m1,bar: b,<<: *m2,baz: b,<<: *m3,last: y},
+  r1: {first: y,<<: *m3,foo: b,<<: *m2,bar: b,<<: *m1,baz: b,<<: *m0,last: y},
+  r2: {first: y,<<: [*m0,*m1,*m2,*m3],last: y},
+  r3: {first: y,<<: [*m3,*m2,*m1,*m0],last: y},
+}

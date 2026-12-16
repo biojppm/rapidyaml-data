@@ -1,0 +1,23 @@
+
+%TAG !foo! bar-
+---
+plain: plain
+'squo': 'squo'
+"dquo": "dquo"
+? &anchor !tag |-
+  literal
+: &anchor !tag |-
+  literal
+? &anchor !<tag> >-
+  folded
+: &anchor !<tag> >-
+  folded
+flow seq: [val, val]
+flow map: {key: val}
+block seq:
+  - val
+  - val
+block map:
+  key: val
+empty val:
+ : empty key

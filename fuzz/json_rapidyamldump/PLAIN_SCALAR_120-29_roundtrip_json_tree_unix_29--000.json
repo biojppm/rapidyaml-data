@@ -1,0 +1,6 @@
+[
+  "a plain scalar with several lines\nand blank lines\nas well",
+  "and another plain scalar",
+  "and yet another one\n\n\nwith many lines\nand yet more",
+  "deindented"
+]

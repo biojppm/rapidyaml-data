@@ -1,0 +1,10 @@
+[
+  {base_1: &base_1 {a: 10,b: 10}},
+  {base_2: &base_2 {b: 20}},
+  {k1: {!!merge <<: *base_1,!!merge <<: *base_2}},
+  {k2: {!!merge <<: *base_2,!!merge <<: *base_1}},
+  {k3: {a: 100,!!merge <<: *base_1,!!merge <<: *base_2}},
+  {k4: {!!merge <<: *base_1,!!merge <<: *base_2,a: 100}},
+  {k5: {a: 100,!!merge <<: *base_2,!!merge <<: *base_1}},
+  {k6: {!!merge <<: *base_2,!!merge <<: *base_1,a: 100}}
+]

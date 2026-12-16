@@ -1,0 +1,5 @@
+
+map: {true: false, 0: 1, True: False}
+seq: [true, false, 0, 1, True, False]
+noval:
+: nokey

@@ -1,0 +1,5 @@
+map0: &map0
+  k0: v0
+map1: &map1
+  k1: v1
+  <<: [*map0,*map1]

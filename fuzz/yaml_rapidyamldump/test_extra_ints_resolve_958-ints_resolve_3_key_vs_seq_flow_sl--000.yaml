@@ -1,0 +1,1 @@
+{   &keyscalar key: &valscalar val,   &keyseq [a, b]: &valseq [c, d],   &keymap {e: f}: &valmap {g: h},   *valscalar : *keyscalar,   *valseq : *keyseq,   *valmap : *keymap, }

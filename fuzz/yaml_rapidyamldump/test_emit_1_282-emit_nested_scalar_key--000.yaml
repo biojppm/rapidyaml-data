@@ -1,0 +1,8 @@
+key: {c: d}
+e: [f]
+g: h
+bmap:
+  a: b
+bseq:
+  - a
+  - b

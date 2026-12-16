@@ -1,0 +1,5 @@
+? &mapanchor
+  *ref : bar
+: baz
+   # this is a comment
+

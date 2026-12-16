@@ -1,0 +1,7 @@
+indentless:
+- {}:
+  : val0
+  ? -
+  : val1
+   # this is a comment
+

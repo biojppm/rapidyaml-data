@@ -1,0 +1,6 @@
+
+map: {0: 10, 1: 11, 2: 12}
+map empty: {}
+seq: [0, 1, 2, 3]
+seq empty: []
+null:

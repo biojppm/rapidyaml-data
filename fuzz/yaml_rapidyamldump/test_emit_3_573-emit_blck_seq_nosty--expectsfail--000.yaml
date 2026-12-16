@@ -1,0 +1,6 @@
+- !str scalar
+- &str scalar
+- !map {a: b}
+- &map {c: d}
+- !seq [e,f]
+- &seq [g,h]

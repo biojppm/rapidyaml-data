@@ -1,0 +1,176 @@
+--- &merg1
+rep: m11
+rep: m12
+--- &merg2
+rep: m21
+rep: m22
+---
+rep: O1
+bar: a
+rep: O2
+rep: O3
+---
+<<: *merg1
+rep: o1
+bar: a00
+rep: o2
+rep: o3
+<<: *merg2
+---
+rep: o1
+<<: *merg1
+bar: a01
+rep: o2
+<<: *merg2
+rep: o3
+---
+rep: o1
+bar: a02
+<<: *merg1
+<<: *merg2
+rep: o2
+rep: o3
+---
+rep: o1
+bar: a03
+<<: *merg2
+rep: o2
+<<: *merg1
+rep: o3
+---
+rep: o1
+<<: *merg2
+bar: a04
+rep: o2
+rep: o3
+<<: *merg1
+---
+<<: [*merg1,*merg2]
+rep: o1
+bar: a05
+rep: o2
+rep: o3
+---
+<<: [*merg2,*merg1]
+rep: o1
+bar: a06
+rep: o2
+rep: o3
+---
+<<: *merg1
+<<: *merg2
+rep: o1
+bar: a07
+rep: o2
+rep: o3
+---
+<<: *merg2
+<<: *merg1
+rep: o1
+bar: a08
+rep: o2
+rep: o3
+---
+rep: o1
+<<: [*merg1,*merg2]
+bar: a09
+rep: o2
+rep: o3
+---
+rep: o1
+<<: [*merg2,*merg1]
+bar: a10
+rep: o2
+rep: o3
+---
+rep: o1
+<<: *merg1
+<<: *merg2
+bar: a11
+rep: o2
+rep: o3
+---
+rep: o1
+<<: *merg2
+<<: *merg1
+bar: a12
+rep: o2
+rep: o3
+---
+rep: o1
+bar: a13
+<<: [*merg1,*merg2]
+rep: o2
+rep: o3
+---
+rep: o1
+bar: a14
+<<: [*merg2,*merg1]
+rep: o2
+rep: o3
+---
+rep: o1
+bar: a15
+<<: *merg1
+<<: *merg2
+rep: o2
+rep: o3
+---
+rep: o1
+bar: a16
+<<: *merg2
+<<: *merg1
+rep: o2
+rep: o3
+---
+rep: o1
+bar: a17
+rep: o2
+<<: [*merg1,*merg2]
+rep: o3
+---
+rep: o1
+bar: a18
+rep: o2
+<<: [*merg2,*merg1]
+rep: o3
+---
+rep: o1
+bar: a19
+rep: o2
+<<: *merg1
+<<: *merg2
+rep: o3
+---
+rep: o1
+bar: a20
+rep: o2
+<<: *merg2
+<<: *merg1
+rep: o3
+---
+rep: o1
+bar: a21
+rep: o2
+rep: o3
+<<: [*merg1,*merg2]
+---
+rep: o1
+bar: a22
+rep: o2
+rep: o3
+<<: [*merg2,*merg1]
+---
+rep: o1
+bar: a23
+rep: o2
+rep: o3
+<<: *merg1
+<<: *merg2
+---
+rep: o1
+bar: a24
+rep: o2
+rep: o3
+<<: *merg2
+<<: *merg1

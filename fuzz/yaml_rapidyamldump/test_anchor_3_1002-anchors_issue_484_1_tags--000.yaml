@@ -1,0 +1,18 @@
+base_1: &base_1
+  !ta1 a: !tva1 a1
+base_2: &base_2
+  !tb2 b: !tvb2 b2
+k1:
+  <<: *base_1
+  <<: *base_2
+k2:
+  <<: *base_2
+  <<: *base_1
+k3:
+  !tak3 a: !tvak3 ak3
+  <<: *base_1
+  <<: *base_2
+k4:
+  <<: *base_1
+  <<: *base_2
+  !tak4 a: !tvak4 ak4

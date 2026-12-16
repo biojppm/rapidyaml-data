@@ -1,0 +1,10 @@
+map0: &map0
+  key0: val00
+  key1: val10
+  key2: val20
+map1: &map1
+  key1: val11
+map2: &map2
+  key2: val22
+inherit:
+  <<: [*map0,*map1,*map2]

@@ -1,0 +1,16 @@
+[
+  "hello0\nthere\n",
+  "hello1\nthere\n",
+  "hello2\nthere\n",
+  "ciao3\nqua\n",
+  "ciao4\nqua\n",
+  "ciao5\nqua\n",
+  [
+    "hello6\nthere\n",
+    "ciao7\nqua\n"
+  ],
+  {
+    "foo": "hello8\nthere\n",
+    "bar": "ciao9\nqua\n"
+  }
+]

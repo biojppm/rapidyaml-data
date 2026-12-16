@@ -1,0 +1,5 @@
+foo: bar
+? &mapanchor !maptag {this: is,a: keymap}
+: [and,now,a,seq,val]
+? &seqanchor !seqtag [now,reversed]
+: {of: course}

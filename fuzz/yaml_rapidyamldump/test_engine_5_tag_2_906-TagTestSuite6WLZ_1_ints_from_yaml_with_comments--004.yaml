@@ -1,6 +1,0 @@
---- !foo "bar"
-...
-%TAG ! tag:example.com,2000:app/
---- !<tag:example.com,2000:app/foo> "bar"
-   # this is a comment
-

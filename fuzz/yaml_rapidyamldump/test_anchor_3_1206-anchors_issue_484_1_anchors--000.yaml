@@ -1,0 +1,18 @@
+base_1: &base_1
+  &aa1 a: &ava1 a1
+base_2: &base_2
+  &ab2 b: &avb2 b2
+k1:
+  <<: *base_1
+  <<: *base_2
+k2:
+  <<: *base_2
+  <<: *base_1
+k3:
+  &aak3 a: &avak3 ak3
+  <<: *base_1
+  <<: *base_2
+k4:
+  <<: *base_1
+  <<: *base_2
+  &aak4 a: &avak4 ak4
